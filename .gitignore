@@ -1,4 +1,4 @@
-include/imp/*
+include/imp/*.hh
 build
 
 # No clue why vscode generated this but I know better than to touch coconut.jpg
